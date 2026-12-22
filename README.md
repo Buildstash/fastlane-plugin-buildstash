@@ -1,7 +1,7 @@
 # Fastlane Buildstash Plugin
 
 ## Overview
-The `fastlane-plugin-buildstash` plugin allows you to upload build artifacts to Buildstash seamlessly as part of your Fastlane workflow. This plugin ensures that your builds are efficiently stored and accessible for further processing.
+The `fastlane-plugin-buildstash` plugin allows you to upload build artifacts to [Buildstash](https://buildstash.com) seamlessly as part of your Fastlane workflow. This plugin ensures that your builds are efficiently stored and accessible for further processing.
 
 ## Installation
 You can install this plugin to your project running:
@@ -203,7 +203,7 @@ bundle exec rspec
 Contributions are welcome.
 
 ## Support
-For issues and feature requests, please contact the internal development team or submit an issue on GitLab.
+For help, see the [fastlane setup in the Buildstash docs](https://docs.buildstash.com/integrations/ci/fastlane) or contact [Buildstash support](https://support.buildstash.com). For bugs and feature requests, open an issue on [GitHub](https://github.com/buildstash/fastlane-plugin-buildstash/issues).
 
 ## Thanks
 Credit to [Yann Miecielica](https://github.com/yMiecie) and the team at [Gimbal Cube](https://us.gimbalcube.com/) for contributions to this plugin.

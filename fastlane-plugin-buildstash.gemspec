@@ -9,8 +9,13 @@ Gem::Specification.new do |spec|
   spec.email         = 'hello@buildstash.com'
 
   spec.summary       = 'Fastlane plugin to upload built apps to Buildstash - store, organize, and distribute your builds.'
-  spec.homepage      = "https://github.com/buildstash/fastlane-plugin-buildstash"
+  spec.homepage      = "https://buildstash.com"
   spec.license       = "MIT"
+  spec.metadata      = {
+    "source_code_uri" => "https://github.com/buildstash/fastlane-plugin-buildstash",
+    "documentation_uri" => "https://docs.buildstash.com/integrations/ci/fastlane",
+    "bug_tracker_uri" => "https://github.com/buildstash/fastlane-plugin-buildstash/issues"
+  }
 
   spec.files         = Dir["lib/**/*"] + %w(README.md LICENSE)
   spec.test_files    = spec.files.grep(%r{^(test|spec|features)/})
